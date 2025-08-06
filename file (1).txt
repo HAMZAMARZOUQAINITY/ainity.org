@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Ainity – Smart Blockchain Currency</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    body {
+
+      margin: 0;
+
+      font-family: 'Inter', sans-serif;
+
+      background: url('universe.gif') no-repeat center center fixed;
+
+      background-size: cover;
+
+      color: white;
+
+    }
+
+    header {
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      padding: 20px 40px;
+
+      background-color: rgba(26, 0, 51, 0.8);
+
+      border-bottom: 1px solid #4c007d;
+
+    }
+
+    .logo {
+
+      display: flex;
+
+      align-items: center;
+
+    }
+
+    .logo img {
+
+      height: 40px;
+
+      margin-right: 10px;
+
+    }
+
+    nav a {
+
+      margin: 0 15px;
+
+      text-decoration: none;
+
+      color: white;
+
+      font-weight: 500;
+
+    }
+
+    .cta-button {
+
+      background-color: #b833ff;
+
+      color: white;
+
+      padding: 10px 20px;
+
+      border-radius: 25px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    .hero {
+
+      text-align: center;
+
+      padding: 80px 20px;
+
+    }
+
+    .hero h1 {
+
+      font-size: 2.5em;
+
+      margin-bottom: 20px;
+
+    }
+
+    .hero p {
+
+      font-size: 1.2em;
+
+      max-width: 600px;
+
+      margin: 0 auto 30px;
+
+    }
+
+    .hero .buttons a {
+
+      margin: 10px;
+
+      padding: 12px 24px;
+
+      background-color: #b833ff;
+
+      color: white;
+
+      border-radius: 25px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    .section {
+
+      padding: 60px 20px;
+
+      max-width: 1000px;
+
+      margin: auto;
+
+      background-color: rgba(26, 0, 51, 0.8);
+
+      border-radius: 12px;
+
+    }
+
+    .section h2 {
+
+      text-align: center;
+
+      margin-bottom: 30px;
+
+      color: #b833ff;
+
+    }
+
+    .columns {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: space-between;
+
+    }
+
+    .column {
+
+      flex: 1;
+
+      min-width: 280px;
+
+      margin: 10px;
+
+      background-color: #2a0050;
+
+      padding: 20px;
+
+      border-radius: 10px;
+
+    }
+
+    .social-buttons {
+
+      display: flex;
+
+      justify-content: center;
+
+      flex-wrap: wrap;
+
+      gap: 15px;
+
+      margin-top: 30px;
+
+    }
+
+    .social-buttons a {
+
+      background-color: #b833ff;
+
+      color: white;
+
+      padding: 10px 20px;
+
+      border-radius: 20px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      padding: 30px 20px;
+
+      background-color: rgba(26, 0, 51, 0.8);
+
+      border-top: 1px solid #4c007d;
+
+      font-size: 0.9em;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">
+
+      <img src="ainity-logo.png" alt="Ainity Logo" />
+
+      <span><strong>AINITY</strong></span>
+
+    </div>
+
+    <nav>
+
+      <a href="#vision">Vision</a>
+
+      <a href="#whitepaper">Whitepaper</a>
+
+      <a href="#swap">AinitySwap</a>
+
+      <a href="#rewards">Rewards</a>
+
+      <a href="#join">Join Us</a>
+
+    </nav>
+
+    <a class="cta-button" href="#get-started">Get Started</a>
+
+  </header>
+
+  <section class="hero">
+
+    <h1>Ainity — The Smart Currency for the Advanced Blockchain Era</h1>
+
+    <p>An adaptable currency linking AI and decentralized technologies, with dynamic price stabilization to Bitcoin.</p>
+
+    <div class="buttons">
+
+      <a href="#project">Explore the Project</a>
+
+      <a href="AInity white paper finished-5.pdf" download>Download Whitepaper</a>
+
+    </div>
+
+  </section>
+
+  <section class="section" id="vision">
+
+    <h2>Vision & Mission</h2>
+
+    <div class="columns">
+
+      <div class="column">
+
+        <h3>Vision</h3>
+
+        <p>We envision a decentralized, intelligent, and resilient financial future where digital assets become the infrastructure of trust and growth.</p>
+
+      </div>
+
+      <div class="column">
+
+        <h3>Mission</h3>
+
+        <p>Ainity aims to be the smart fuel for decentralized economies by integrating AI, Bitcoin price stabilization, and programmability via EVM.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="section" id="rewards">
+
+    <h2>Hold and Earn – Rewards for Ainity Holders</h2>
+
+    <p style="text-align:center;">Automated reward system for long-term holders, with transaction fees intelligently directed to reinforce stability.</p>
+
+  </section>
+
+  <section class="section" id="join">
+
+    <h2>Join the Ainity Community</h2>
+
+    <div class="social-buttons">
+
+      <a href="https://www.reddit.com/u/AINITY/s/7lRVgeO0OJ">Reddit</a>
+
+      <a href="https://www.instagram.com/ainity_founder/profilecard/?igsh=MXQ5cm03YzFsdnk2OQ==">Instagram</a>
+
+      <a href="https://t.me/ainitycrypto">Telegram</a>
+
+      <a href="https://discord.gg/SrpBkF98">Discord</a>
+
+      <a href="https://x.com/ainitychain1?s=21">X (Twitter)</a>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    <p>© 2025 Ainity. All rights reserved.</p>
+
+    <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></p>
+
+  </footer>
+
+</body>
+
+</html>
